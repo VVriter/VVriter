@@ -21,9 +21,9 @@ Client work (private code, live sites): online stores on WooCommerce, interactiv
 
 ### Stack
 
-**Mobile & web:** Flutter / Dart, TypeScript, Vue / Nuxt, React, three.js
-**Backend:** Node.js, Python, PHP / WordPress, PostgreSQL, SQLite, Redis
-**Other:** Rust, Docker, nginx, Linux servers, GitHub Actions, Telegram Bot API, Claude / OpenAI APIs, n8n
+- **Mobile & web:** Flutter / Dart, TypeScript, Vue / Nuxt, React, three.js
+- **Backend:** Node.js, Python, PHP / WordPress, PostgreSQL, SQLite, Redis
+- **Other:** Rust, Docker, nginx, Linux servers, GitHub Actions, Telegram Bot API, Claude / OpenAI APIs, n8n
 
 ### Contact
 
