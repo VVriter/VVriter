@@ -1,24 +1,30 @@
-# Hello, I'm Roman 👋
+### Hi, I'm Roman 👋
 
-I’m a passionate developer who loves to work on exciting projects. I enjoy building web applications, automating workflows, and learning new technologies.
+Developer from Ukraine. I build things end to end, from the first sketch to production and the invoice.
 
-### 🚀 About Me
+- **Flutter and frontend developer at [FintechPro](https://www.fintechpro.com.ua/)**: banking apps and research prototypes for Ukrainian banks.
+- **Founder of [WebCore](https://web-core.agency)**: a small studio that builds online stores, 3D product configurators, Telegram bots and AI agents for businesses.
+- I work with AI agents every day (Claude Code, n8n), write my own skills and hooks for them, and have mentored interns on n8n automation.
 
-- 📫 How to reach me: https://t.me/dazed68
+### Things I've built
 
----
+| Project | What it is | Stack |
+|---|---|---|
+| [**ASCII Realm**](https://github.com/VVriter/ascii-realm) | Dark-fantasy 3D action RPG that runs in the terminal, with its own software rasterizer. [Play in the browser](https://realm.web-core.agency/play/) | Rust, WebAssembly |
+| [**AI City**](https://github.com/VVriter/ai-city) | A 3D city that grows with every Claude Code prompt: agents fly as drones, full-day replay, task timeline | Node.js, three.js, Claude Code hooks |
+| [**Etude**](https://github.com/VVriter/etude) | AI piano coach in the browser: hears your playing, follows the score, stops and explains mistakes. [Live demo](https://etude.web-core.agency) | Web Audio, AudioWorklet, VexFlow |
+| [**FPV Online**](https://github.com/VVriter/FPV-ONLINE) | Free browser FPV drone simulator, works with a controller. [Fly](https://vvriter.github.io/FPV-ONLINE/) | JavaScript |
+| [**EduRank**](https://github.com/VVriter/EduRank) | Ranking system for Ukrainian schools | Vue |
+| [**schedule.kpi.ua**](https://github.com/VVriter/schedule.kpi.ua) | Schedule UI for Igor Sikorsky Kyiv Polytechnic Institute | TypeScript |
 
-### 🛠 Tech Stack
+Client work (private code, live sites): online stores on WooCommerce, interactive 3D configurators for manufacturers, a free website audit bot with a CRM behind it, and a Telegram Mini App for exam prep.
 
-- 💻 Languages: ![Java](https://img.shields.io/badge/Java-black?style=flat-square&logo=openjdk) ![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript) ![TypeScript](https://img.shields.io/badge/-TypeScript-black?style=flat-square&logo=typescript) ![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=python)
-- 🌐 Web Development: ![Vue.js](https://img.shields.io/badge/-Vue.js-black?style=flat-square&logo=vue.js) ![React](https://img.shields.io/badge/-React-black?style=flat-square&logo=react) ![Node.js](https://img.shields.io/badge/-Node.js-black?style=flat-square&logo=node.js) ![HTML5](https://img.shields.io/badge/-HTML5-black?style=flat-square&logo=html5) ![CSS3](https://img.shields.io/badge/-CSS3-black?style=flat-square&logo=css3)
-- 🛢 Databases: ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-black?style=flat-square&logo=postgresql) ![MongoDB](https://img.shields.io/badge/-MongoDB-black?style=flat-square&logo=mongodb) ![MySQL](https://img.shields.io/badge/-MySQL-black?style=flat-square&logo=mysql)
-- ⚙️ DevOps: ![Docker](https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-black?style=flat-square&logo=githubactions)
+### Stack
 
----
+**Mobile & web:** Flutter / Dart, TypeScript, Vue / Nuxt, React, three.js
+**Backend:** Node.js, Python, PHP / WordPress, PostgreSQL, SQLite, Redis
+**Other:** Rust, Docker, nginx, Linux servers, GitHub Actions, Telegram Bot API, Claude / OpenAI APIs, n8n
 
-### 📊 GitHub Stats
+### Contact
 
-| **GitHub Stats** | **Top Languages** |
-| --- | --- |
-| ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=VVriter&show_icons=true&hide_border=true&theme=radical) | ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=VVriter&layout=compact&hide_border=true&theme=radical) |
+[web-core.agency](https://web-core.agency) · Telegram [@Web_Core_Agency](https://t.me/Web_Core_Agency)
