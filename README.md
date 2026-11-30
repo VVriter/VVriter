@@ -21,12 +21,10 @@ A 3D city that grows with every prompt I send to Claude Code. Each prompt become
 
 **More projects**
 
-| Project | What it is | Try it |
-|---|---|---|
-| [**Etude**](https://github.com/VVriter/etude) | AI piano coach in the browser: hears you play, follows the score, stops and explains mistakes | [Live demo](https://etude.web-core.agency) |
-| [**FPV Online**](https://github.com/VVriter/FPV-ONLINE) | Browser FPV drone simulator that works with a real controller | [Fly](https://vvriter.github.io/FPV-ONLINE/) |
-| [**EduRank**](https://github.com/VVriter/EduRank) | Ranking system for Ukrainian schools | |
-| [**schedule.kpi.ua**](https://github.com/VVriter/schedule.kpi.ua) | Schedule UI for Igor Sikorsky Kyiv Polytechnic Institute | [schedule.kpi.ua](https://schedule.kpi.ua) |
+- [**Etude**](https://github.com/VVriter/etude): AI piano coach in the browser that hears you play, follows the score, stops and explains mistakes. [Live demo](https://etude.web-core.agency)
+- [**FPV Online**](https://github.com/VVriter/FPV-ONLINE): browser FPV drone simulator that works with a real controller. [Fly](https://vvriter.github.io/FPV-ONLINE/)
+- [**EduRank**](https://github.com/VVriter/EduRank): ranking system for Ukrainian schools
+- [**schedule.kpi.ua**](https://github.com/VVriter/schedule.kpi.ua): schedule UI for Igor Sikorsky Kyiv Polytechnic Institute
 
 Client work lives in private repos. Cases are on [web-core.agency](https://web-core.agency).
 
