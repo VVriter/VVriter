@@ -44,10 +44,10 @@ A 3D city that grows with every prompt I send to Claude Code. Each prompt become
 ## GitHub stats
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=VVriter&show_icons=true&include_all_commits=true&rank_icon=github&bg_color=0b0a10&title_color=f4f1ea&text_color=b9b4c4&icon_color=e0566b&hide_border=true&border_radius=14" alt="GitHub stats" height="170">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VVriter&layout=compact&langs_count=8&bg_color=0b0a10&title_color=f4f1ea&text_color=b9b4c4&icon_color=e0566b&hide_border=true&border_radius=14" alt="Top languages" height="170">
+  <img src="https://github-readme-stats.vercel.app/api?username=VVriter&show_icons=true&include_all_commits=true&rank_icon=github&disable_animations=true&bg_color=0b0a10&title_color=f4f1ea&text_color=b9b4c4&icon_color=e0566b&hide_border=true&border_radius=14" alt="GitHub stats" height="170">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VVriter&layout=compact&langs_count=8&disable_animations=true&bg_color=0b0a10&title_color=f4f1ea&text_color=b9b4c4&icon_color=e0566b&hide_border=true&border_radius=14" alt="Top languages" height="170">
 </p>
-<img src="https://streak-stats.demolab.com?user=VVriter&background=0b0a10&border=0b0a10&stroke=2a2733&ring=e0566b&fire=e0566b&currStreakNum=f4f1ea&sideNums=f4f1ea&currStreakLabel=e0566b&sideLabels=b9b4c4&dates=8a8496&hide_border=true&border_radius=14" alt="Contribution streak" height="170">
+<img src="https://streak-stats.demolab.com?user=VVriter&disable_animations=true&background=0b0a10&border=0b0a10&stroke=2a2733&ring=e0566b&fire=e0566b&currStreakNum=f4f1ea&sideNums=f4f1ea&currStreakLabel=e0566b&sideLabels=b9b4c4&dates=8a8496&hide_border=true&border_radius=14" alt="Contribution streak" height="170">
 
 <sub>Most of my work is in private client and company repositories, so these numbers show only the public part.</sub>
 
