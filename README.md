@@ -34,6 +34,14 @@ A 3D city that grows with every prompt I send to Claude Code. Each prompt become
 
 <br>
 
+<a href="https://github.com/VVriter/tg-draft"><img src="assets/tg-draft.png" alt="tg-draft: a Telegram draft pane inside Claude Code, four frames from the demo video" width="100%"></a>
+
+**[tg-draft](https://github.com/VVriter/tg-draft)** &nbsp;·&nbsp; TypeScript, Python, Claude Code mods and skills<br>
+Answer Telegram from Claude Code. Claude re-reads the chat, takes in the context of the project and writes the reply; I see it in a pane beside the conversation exactly as Telegram will show it, and nothing is sent until I press Send.<br>
+[Watch the demo (1 min)](https://github.com/VVriter/tg-draft/blob/main/media/tg-draft-en.mp4)
+
+<br>
+
 **More projects**
 
 - [**Etude**](https://github.com/VVriter/etude): AI piano coach in the browser that hears you play, follows the score, stops and explains mistakes. [Live demo](https://etude.web-core.agency)
